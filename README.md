@@ -13,7 +13,7 @@ c) for(int i = 0; i < N; i++)
 
 4. ¿Qué imprime el siguiente código?
 int m[2][3] = {{1,2,3},{4,5,6}}; cout << m[1][2];
-a) 3
+a) 6
 
 5. Dada la siguiente declaración, ¿qué valor tiene mat[1][2]?
 int mat[2][3] = { {5, 10}, {7} };
